@@ -1,0 +1,36 @@
+# ──────────────────────────────────────────────────────────────────────────────
+# NexusRAG — Production Dependencies
+# ──────────────────────────────────────────────────────────────────────────────
+# Install with:  pip install -r requirements.txt
+
+# ── LLM Orchestration ────────────────────────────────────────────────────────
+langchain==0.3.25
+langchain-community==0.3.23
+langchain-openai==0.3.16
+langchain-text-splitters==0.3.8
+langgraph==0.4.1
+
+# ── Vector Store ─────────────────────────────────────────────────────────────
+chromadb==0.6.3
+
+# ── Embeddings & Re-ranking ───────────────────────────────────────────────────
+sentence-transformers==3.4.1   # CrossEncoder + bi-encoder utilities
+rank-bm25==0.2.2               # BM25 sparse retrieval
+
+# ── Document Parsing ──────────────────────────────────────────────────────────
+pypdf==5.4.0                   # PDF text extraction
+unstructured==0.17.2           # Markdown / HTML parsing
+
+# ── API Layer ─────────────────────────────────────────────────────────────────
+fastapi==0.115.12
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20       # multipart/form-data for file uploads
+pydantic==2.11.3
+
+# ── Configuration ─────────────────────────────────────────────────────────────
+python-dotenv==1.1.0
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+pytest==8.3.5
+pytest-asyncio==0.25.3
+httpx==0.28.1                  # ASGI test client for FastAPI
